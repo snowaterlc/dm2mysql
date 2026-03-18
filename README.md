@@ -161,7 +161,7 @@ python main.py
 
 ## 日志文件
 
-程序运行日志保存在 `migration.log` 文件中。
+程序运行日志保存在 `error.log` 文件中。
 
 ## 许可证
 

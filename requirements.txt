@@ -1,0 +1,5 @@
+# -*- coding: utf-8 -*-
+# dmPython: 达梦官方Python驱动(如需使用需单独安装)
+pyodbc>=4.0.0
+pymysql>=1.0.0
+tkcalendar>=1.6.0

@@ -1,0 +1,23 @@
+{
+  "dameng": {
+    "host": "127.0.0.1",
+    "port": 5236,
+    "username": "SYSDBA",
+    "password": "",
+    "database": "databasename",
+    "connection_method": "dmPython"
+  },
+  "mysql": {
+    "host": "localhost",
+    "port": 3306,
+    "username": "root",
+    "password": "",
+    "database": "jigai",
+    "charset": "utf8mb4"
+  },
+  "notes": {
+    "dameng_connection": "支持两种连接方式: 1. dmPython(官方驱动) 2. pyodbc(ODBC连接)",
+    "dmPython_install": "如需使用dmPython，请从达梦官网下载并安装Python驱动",
+    "odbc_install": "使用ODBC需先安装达梦ODBC驱动并配置数据源"
+  }
+}
